@@ -1,55 +1,59 @@
-# ArcEdu: Elevando a Educação com Video Games.
-O ArcEdu é um projeto inovador desenvolvido por estudantes do IFMS que visa integrar video games nas instituições de ensino. Nosso objetivo é transformar a aprendizagem, promovendo a cultura, o bem-estar mental e o engajamento educacional através de experiências lúdicas e imersivas.
+# ArcEdu
 
-# 👥 Contato Equipe:
+Projeto acadêmico desenvolvido por estudantes do **IFMS — Campus Ponta Porã** para integrar videogames às instituições de ensino, promovendo cultura, bem-estar mental e um aprendizado mais engajador por meio de experiências lúdicas e imersivas.
 
-- Matheus Colman // Contato: matheus.leonel@estudante.ifms.edu.br
-- Ivan Gabriel // Contato: ivan.rodrigues@estudante.ifms.edu.br
-- Santiago Ariel// contato: santiago.mendoza@estudante.ifms.edu.br
+## Objetivo
 
-# 👤 Orientadores:
-   
-- Professor: Lucas Rodrigues // Contato: lucas.rodrigues@ifms.edu.br
-- Professor: Franz Corsini // Contato: franz.corsini@ifms.edu.br
+Utilizar o potencial dos videogames como ferramenta de apoio ao desenvolvimento integral do aluno, aproximando tecnologia, cultura e educação.
 
-## 🎯 Objetivo
+## Estrutura do repositório
 
-O objetivo da iniciativa ArcEdu é transformar a educação, integrando video games de forma estratégica e significativa nas instituições de ensino para promover a cultura, o bem-estar mental e um aprendizado mais engajador e eficaz.
+```text
+ArcEdu/
+├── Project/          # Materiais do projeto (Fecifron e TCC)
+├── api-de-conexão/   # API de conexão em Python/Flask
+│   ├── app/          # Código da aplicação
+│   ├── run.py        # Ponto de entrada da API
+│   ├── requirements.txt
+│   └── db_ArcEdu.mwb # Modelo do banco de dados (MySQL Workbench)
+├── LICENSE
+└── README.md
+```
 
-Em poucas palavras, buscamos revolucionar a experiência educacional, utilizando o potencial dos video games como ferramentas para o desenvolvimento integral do aluno no século XXI.
+## Tecnologias
 
-## 🚀 Tecnologias Utilizadas
+- Python e Flask na API de conexão
+- MySQL como banco de dados
+- HTML, CSS e JavaScript
+- PHP
+- React Native
+- Arduino e STEM nas atividades do projeto
 
-Aqui estão as tecnologias que foram empregadas no desenvolvimento deste projeto:
+## Como executar a API
 
-### Linguagens e Frameworks
+Requisitos: Python 3.13 e um servidor MySQL configurado localmente.
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React Native" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-</p>
+```bash
+git clone https://github.com/Ivanzitus/ArcEdu.git
+cd ArcEdu/api-de-conexão
+pip install -r requirements.txt
+python run.py
+```
 
-### Ferramentas e Plataformas de Desenvolvimento
+As credenciais e configurações locais devem ficar em variáveis de ambiente, fora do repositório. Use o arquivo de modelo apenas como referência de quais variáveis são necessárias e nunca envie senhas reais para o GitHub.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
-  <img src="https://img.shields.io/badge/STEM-000000?style=for-the-badge&logo=stem&logoColor=white" alt="STEM">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" alt="NPM" width="40" height="40"/>
-</p>
+## Equipe
 
+- Matheus Colman
+- Ivan Gabriel Magalhães Rodrigues
+- Santiago Ariel
 
-## 📄 Licença
+Orientadores: Lucas Rodrigues e Franz Corsini.
+
+## Status
+
+Projeto acadêmico em desenvolvimento no IFMS — Campus Ponta Porã.
+
+## Licença
 
 Este projeto está licenciado sob a [Licença MIT](./LICENSE).
-
----
-
-> Projeto acadêmico desenvolvido no IFMS - Campus Ponta Porã.
